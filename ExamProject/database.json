@@ -1,0 +1,178 @@
+{
+  "Doctor_1": {
+    "name": "Rauf",
+    "surname": "Aliyev",
+    "field": "Cardiologist",
+    "exp": 15,
+    "phone": "+994501234567",
+    "email": "rauf@klinik.com"
+  },
+  "Doctor_2": {
+    "name": "Nigar",
+    "surname": "Mammadova",
+    "field": "Cardiologist",
+    "exp": 9,
+    "phone": "+994511234568",
+    "email": "nigar@klinik.com"
+  },
+  "Doctor_3": {
+    "name": "Elchin",
+    "surname": "Abbasov",
+    "field": "Psychiatrist",
+    "exp": 2,
+    "phone": "+9943627223",
+    "email": "elchinabbasovclinic@gmail.com"
+  },
+  "Doctor_4": {
+    "name": "Leyla",
+    "surname": "Quliyeva",
+    "field": "Surgeon",
+    "exp": 12,
+    "phone": "+994701234570",
+    "email": "leyla@klinik.com"
+  },
+  "Doctor_5": {
+    "name": "Vusal",
+    "surname": "Ibrahimov",
+    "field": "Ophthalmologist",
+    "exp": 7,
+    "phone": "+994501234571",
+    "email": "vusal@klinik.com"
+  },
+  "Doctor_6": {
+    "name": "Aydan",
+    "surname": "Rzayeva",
+    "field": "Ophthalmologist",
+    "exp": 11,
+    "phone": "+994451234572",
+    "email": "aydan@klinik.com"
+  },
+  "Doctor_7": {
+    "name": "Orxan",
+    "surname": "Huseynov",
+    "field": "Neurologist",
+    "exp": 18,
+    "phone": "+994501234573",
+    "email": "orxan@klinik.com"
+  },
+  "Doctor_8": {
+    "name": "Selcan",
+    "surname": "Babayeva",
+    "field": "Neurologist",
+    "exp": 6,
+    "phone": "+994701234574",
+    "email": "selcan@klinik.com"
+  },
+  "Doctor_9": {
+    "name": "Kamran",
+    "surname": "Nasirov",
+    "field": "Orthopedist",
+    "exp": 22,
+    "phone": "+994501234575",
+    "email": "kamran@klinik.com"
+  },
+  "Doctor_10": {
+    "name": "Gunay",
+    "surname": "Cafarova",
+    "field": "Orthopedist",
+    "exp": 5,
+    "phone": "+994451234576",
+    "email": "gunay@klinik.com"
+  },
+  "Doctor_11": {
+    "name": "Tural",
+    "surname": "Ahmadov",
+    "field": "Pediatrician",
+    "exp": 14,
+    "phone": "+994501234577",
+    "email": "tural@klinik.com"
+  },
+  "Doctor_12": {
+    "name": "Zulfiyye",
+    "surname": "Musayeva",
+    "field": "Pediatrician",
+    "exp": 8,
+    "phone": "+994771234578",
+    "email": "zulfiyye@klinik.com"
+  },
+  "Doctor_13": {
+    "name": "Babek",
+    "surname": "Suleymanov",
+    "field": "Dermatologist",
+    "exp": 10,
+    "phone": "+994501234579",
+    "email": "babek@klinik.com"
+  },
+  "Doctor_14": {
+    "name": "Ulviyye",
+    "surname": "Haciyeva",
+    "field": "Dermatologist",
+    "exp": 4,
+    "phone": "+994451234580",
+    "email": "ulviyye@klinik.com"
+  },
+  "Doctor_15": {
+    "name": "Namiq",
+    "surname": "Rustamov",
+    "field": "Endocrinologist",
+    "exp": 16,
+    "phone": "+994501234581",
+    "email": "namiq@klinik.com"
+  },
+  "Doctor_16": {
+    "name": "Aytaj",
+    "surname": "Karimova",
+    "field": "Endocrinologist",
+    "exp": 3,
+    "phone": "+994771234582",
+    "email": "aytaj@klinik.com"
+  },
+  "Doctor_17": {
+    "name": "Samir",
+    "surname": "Tagiyev",
+    "field": "Urologist",
+    "exp": 13,
+    "phone": "+994551234583",
+    "email": "samir@klinik.com"
+  },
+  "Doctor_18": {
+    "name": "Konul",
+    "surname": "Fataliyeva",
+    "field": "Urologist",
+    "exp": 9,
+    "phone": "+994451234584",
+    "email": "konul@klinik.com"
+  },
+  "Doctor_19": {
+    "name": "Elchin",
+    "surname": "Valiyev",
+    "field": "Psychiatrist",
+    "exp": 11,
+    "phone": "+994501234585",
+    "email": "elchin@klinik.com"
+  },
+  "Doctor_20": {
+    "name": "Narmin",
+    "surname": "Agayeva",
+    "field": "Psychiatrist",
+    "exp": 7,
+    "phone": "+994501234586",
+    "email": "narmin@klinik.com"
+  },
+  "Doctor_21": {
+    "name": "Fidan",
+    "surname": "ALiyeva",
+    "field": "Ophthalmologist",
+    "exp": 5,
+    "phone": "+994506337095",
+    "email": "fidanaliyevaclinic@gmail.com"
+  },
+  "Doctor_22": {
+    "name": "Yunis",
+    "surname": "Nasibli",
+    "field": "Orthopedist",
+    "exp": 9,
+    "phone": "+994559476845",
+    "email": "yunisnasibli@gmail.com"
+  }
+}
